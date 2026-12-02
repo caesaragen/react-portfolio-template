@@ -1,18 +1,30 @@
 {
   "name": "Joel Aduma",
-  "role": "Senior React Native Architect & Mobile Engineer",
-  "heroKicker": "Nairobi, Kenya — mobile & security engineer",
+  "role": "Senior Mobile & Full-Stack Engineer · AI-Augmented Forward Deployed Engineer",
+  "heroKicker": "Nairobi, Kenya — mobile, full-stack & forward deployed engineer",
   "heroHeadline": "I build the parts of a banking app you trust without thinking about it.",
-  "heroSubtext": "5+ years shipping React Native apps for regulated fintech — biometric authentication, offline-first sync, and SCA-compliant architecture — plus AI-integrated products for teams across three continents.",
-  "proofLine": "Diamond Trust Bank, Turing, Zapi.ai, and remote teams across Africa, Europe & Hong Kong.",
+  "heroSubtext": "5+ years shipping secure web and mobile products end to end — SCA-compliant banking apps, biometric authentication and offline-first sync — plus LLM-powered features for development-finance and humanitarian clients. I use AI coding agents across the whole lifecycle to go from customer conversation to production faster.",
+  "proofLine": "Diamond Trust Bank, Turing, Zapi.ai, the African Development Bank's ALSF and DanChurch Aid — plus remote teams across Africa, Europe & Hong Kong.",
   "resumeUrl": "/resume.pdf",
   "showBlog": false,
   "darkMode": false,
   "email": "caesaragen@gmail.com",
   "socials": [
-    { "id": "1", "title": "GitHub", "link": "https://github.com/caesaragen" },
-    { "id": "2", "title": "LinkedIn", "link": "https://www.linkedin.com/in/joel-aduma/" },
-    { "id": "5", "title": "Email", "link": "mailto:caesaragen@gmail.com" }
+    {
+      "id": "1",
+      "title": "GitHub",
+      "link": "https://github.com/caesaragen"
+    },
+    {
+      "id": "2",
+      "title": "LinkedIn",
+      "link": "https://www.linkedin.com/in/joel-aduma/"
+    },
+    {
+      "id": "5",
+      "title": "Email",
+      "link": "mailto:caesaragen@gmail.com"
+    }
   ],
   "featuredProjects": [
     {
@@ -68,49 +80,50 @@
   ],
   "experience": [
     {
-      "company": "Turing",
-      "role": "Full-Stack Software Engineer — Generalist, AI Projects",
-      "period": "Jan 2026 – Apr 2026",
-      "location": "Nairobi, Kenya (Contract)",
-      "points": [
-        "Selected for a global contractor role on Turing's Generalist track, working across ambiguous problem spaces and unfamiliar codebases.",
-        "Integrated LLM capabilities into applications — prompt-driven workflows, data transformation, and intelligent feature layers.",
-        "Collaborated with globally distributed teams on system design, code review, and iterative delivery."
-      ]
-    },
-    {
       "company": "Diamond Trust Bank",
       "role": "Senior React Native Developer",
       "period": "Jul 2023 – Present",
       "location": "Nairobi, Kenya",
       "points": [
-        "Mapped Java SpringBoot microservice APIs to React Native state, ensuring offline-first sync across the flagship banking app.",
-        "Architected modular components and custom hooks in TypeScript and Zustand, cutting code duplication by 30%.",
         "Integrated SCA-compliant biometric MFA, raising the internal security audit score from 78% to 95%.",
-        "Automated build and distribution via Firebase App Distribution and TestFlight, cutting deployment time by 40%.",
-        "Mentored two junior developers on mobile architecture, Git workflow, and performance profiling.",
-        "Drove performance work that cut app startup time by 30% and held crash-free sessions above 99.5%."
+        "Led performance work that cut app startup time by 30% and held crash-free sessions above 99.5%.",
+        "Architected modular components and custom hooks in TypeScript and Zustand, cutting code duplication by 30%.",
+        "Mapped Java Spring Boot microservice APIs to React Native state, enabling reliable offline-first sync across the flagship banking app.",
+        "Automated build and distribution via Firebase App Distribution and TestFlight, cutting release time by 40%.",
+        "Introduced AI-assisted workflows for test writing, refactoring and code review within bank security policies; mentored two junior developers on mobile architecture, Git workflow and performance profiling."
       ]
     },
     {
-      "company": "Amband Ltd",
-      "role": "Full Stack Developer",
-      "period": "Sep 2022 – Jun 2023",
-      "location": "Nairobi, Kenya",
+      "company": "Turing",
+      "role": "Full-Stack Software Engineer — AI Projects (Generalist, Contract)",
+      "period": "Jan 2026 – Apr 2026",
+      "location": "Remote",
       "points": [
-        "Built high-throughput Laravel APIs tuned for low-bandwidth environments behind Android utility apps.",
-        "Shipped the API for a waste-collection system used at Kakuma Refugee Camp, in partnership with DanChurch Aid Kenya."
+        "Selected for Turing's global Generalist track to deliver AI-focused engineering across multiple domains and client codebases.",
+        "Integrated LLM capabilities into products — prompt-driven workflows, data transformation pipelines and intelligent feature layers.",
+        "Ramped quickly on unfamiliar codebases in ambiguous problem spaces, contributing to system design trade-offs between performance, scalability and speed.",
+        "Worked with globally distributed teams through code review, debugging and iterative delivery."
       ]
     },
     {
       "company": "Zummit Africa",
-      "role": "Frontend Developer",
+      "role": "Frontend Developer — Zapi.ai, AI API Marketplace",
       "period": "Nov 2022 – Mar 2023",
       "location": "Lagos, Nigeria (Remote)",
       "points": [
-        "Built modular React + TypeScript components for Zapi.ai, an AI API marketplace.",
-        "Improved onboarding by 40% by integrating AI SDK documentation interfaces for remote teams.",
-        "Raised UI rendering efficiency by 25% through memoization and React performance profiling."
+        "Led front-end integration for a high-traffic AI API marketplace, building modular React + TypeScript components.",
+        "Built dynamic SDK documentation modules with live code previews, improving developer onboarding by 40%.",
+        "Improved UI rendering efficiency by 25% through memoization and React profiling."
+      ]
+    },
+    {
+      "company": "Amband Ltd",
+      "role": "Full-Stack Developer",
+      "period": "Sep 2022 – Jun 2023",
+      "location": "Nairobi, Kenya",
+      "points": [
+        "Built high-throughput Laravel APIs optimised for low-bandwidth networks to power Android utility apps.",
+        "Delivered the API for a waste-collection system used by refugees in Kakuma Refugee Camp, working with DanChurch Aid Kenya."
       ]
     },
     {
@@ -138,24 +151,109 @@
   "skills": [
     {
       "category": "Mobile & Frontend",
-      "items": ["React Native", "TypeScript", "React", "Next.js", "Zustand", "React Navigation", "Context API", "Expo", "GraphQL", "REST APIs"]
+      "items": [
+        "React Native",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "React",
+        "Next.js",
+        "Zustand",
+        "React Navigation",
+        "Context API",
+        "Expo",
+        "HTML5 / CSS3"
+      ]
+    },
+    {
+      "category": "AI & LLM",
+      "items": [
+        "Claude Code",
+        "Cursor",
+        "GitHub Copilot",
+        "ChatGPT",
+        "OpenAI API",
+        "Anthropic API",
+        "Prompt engineering",
+        "Structured outputs",
+        "MCP",
+        "AI-assisted testing & review"
+      ]
+    },
+    {
+      "category": "Backend & APIs",
+      "items": [
+        "Node.js / Express",
+        "Laravel / PHP",
+        "REST",
+        "GraphQL",
+        "MySQL",
+        "MongoDB",
+        "Firebase Firestore",
+        "Supabase"
+      ]
     },
     {
       "category": "Security & Authentication",
-      "items": ["Biometric Auth (Face ID / Touch ID)", "SCA", "MFA", "OAuth2", "JWT", "AWS Liveness Detection"]
-    },
-    {
-      "category": "Backend & Integration",
-      "items": ["Node.js / Express", "Laravel / PHP", "MySQL", "MongoDB"]
+      "items": [
+        "Strong Customer Authentication (SCA)",
+        "Biometric Auth (Face ID / Touch ID)",
+        "MFA",
+        "OAuth2",
+        "JWT",
+        "AWS Liveness Detection",
+        "Secure storage"
+      ]
     },
     {
       "category": "Cloud & Delivery",
-      "items": ["AWS Amplify", "Firebase Firestore", "Firebase Cloud Messaging", "S3", "TestFlight", "Firebase Analytics"]
+      "items": [
+        "AWS Amplify",
+        "S3",
+        "Vercel",
+        "Firebase (FCM, Analytics, App Distribution)",
+        "TestFlight",
+        "CI/CD",
+        "Azure DevOps"
+      ]
     },
     {
       "category": "Testing & Collaboration",
-      "items": ["Jest", "Playwright", "Azure DevOps", "Jira", "Agile / Scrum"]
+      "items": [
+        "Jest",
+        "Playwright",
+        "Agile (Scrum / Kanban)",
+        "Jira",
+        "ClickUp",
+        "Code review",
+        "Mentoring"
+      ]
     }
   ],
-  "about": "I'm a senior React Native engineer based in Nairobi, currently building the mobile banking app at Diamond Trust Bank — the kind of app where a dropped frame or a biometric edge case is a production incident, not a bug ticket.\n\nMost of my last five years have gone into that discipline: bridging device hardware and biometrics with TypeScript mobile architecture, keeping apps usable offline, and passing security audits rather than just clearing them. I've done the same thing for a carbon-offset app with M-PESA payouts and a personal house-hunting app, and shipped the frontend for legal and civic platforms used across Africa.\n\nI've worked with teams in Nairobi, Lagos, Hong Kong, and fully remote AI teams through Turing — different codebases, same habit of asking what happens when the network drops or the fingerprint sensor fails.\n\nCurrently open to senior React Native and mobile architecture roles."
+  "about": "I'm a senior React Native engineer based in Nairobi, currently building the mobile banking app at Diamond Trust Bank — the kind of app where a dropped frame or a biometric edge case is a production incident, not a bug ticket.\n\nMost of my last five years have gone into that discipline: bridging device hardware and biometrics with TypeScript mobile architecture, keeping apps usable offline, and passing security audits rather than just clearing them. I've done the same thing for a carbon-offset app with M-PESA payouts and a personal house-hunting app, and shipped the frontend for legal and civic platforms used across Africa.\n\nI've worked with teams in Nairobi, Lagos, Hong Kong, and fully remote AI teams through Turing — different codebases, same habit of asking what happens when the network drops or the fingerprint sensor fails.\n\nThese days AI is part of how I ship: agentic coding tools for scaffolding, tests and review, and LLM features built into the products themselves. What hasn't changed is the forward deployed habit — sit with the customer, understand the real constraint, and own the product from first conversation to production.\n\nCurrently open to senior React Native, full-stack and forward deployed engineering roles.",
+  "aiPractice": {
+    "heading": "AI-augmented, forward deployed",
+    "intro": "I work close to the people who'll use what I build: turning ambiguous problems into scoped requirements, then owning delivery from discovery to release — with AI tooling at every step and human review on every change.",
+    "points": [
+      {
+        "title": "End-to-end AI-assisted delivery",
+        "body": "Agentic coding tools (Claude Code, Cursor, GitHub Copilot) for scaffolding, refactors, test generation, code review and docs across React, React Native, Next.js, Node and Laravel — gated by CI and human review."
+      },
+      {
+        "title": "LLM product features",
+        "body": "Prompt-driven workflows, structured-output extraction, data transformation and intelligent feature layers on top of OpenAI and Anthropic Claude APIs, with output-quality checks and fallbacks."
+      },
+      {
+        "title": "Agents wired into real systems",
+        "body": "Connecting AI assistants to Supabase, Vercel, Figma and Google Workspace through Model Context Protocol (MCP) servers and third-party APIs to automate data, design-to-code and deployment tasks."
+      },
+      {
+        "title": "Prototype to production",
+        "body": "From customer conversation to a working prototype in days, then hardened with TypeScript, Jest and Playwright tests, auth and observability, and shipped to the App Store, Play Store and Vercel."
+      },
+      {
+        "title": "Customer-embedded delivery",
+        "body": "Worked directly with client teams — the African Development Bank's ALSF, DanChurch Aid, Diamond Trust Bank business units — to gather requirements, demo progress and deploy in low-bandwidth and highly regulated environments."
+      }
+    ]
+  }
 }

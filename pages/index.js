@@ -29,13 +29,15 @@ export default function Home() {
   const featuredListRef = useRef();
   const otherHeadingRef = useRef();
   const otherListRef = useRef();
+  const aiHeadingRef = useRef();
+  const aiListRef = useRef();
   const experienceHeadingRef = useRef();
   const skillsHeadingRef = useRef();
   const skillsListRef = useRef();
   const aboutHeadingRef = useRef();
   const aboutListRef = useRef();
 
-  const scrollTo = (ref) => () =>
+  const scrollTo = (ref) =>
     window.scrollTo({ top: ref.current.offsetTop - 40, left: 0, behavior: "smooth" });
 
   useIsomorphicLayoutEffect(() => {
@@ -49,6 +51,10 @@ export default function Home() {
     revealOnScroll(workRef.current, [workIntroRef.current], { y: 16 });
     revealOnScroll(featuredListRef.current, featuredListRef.current?.children, { y: 20 });
     revealOnScroll(otherListRef.current, [otherHeadingRef.current, otherListRef.current], { y: 16 });
+    if (aiHeadingRef.current) {
+      revealOnScroll(aiHeadingRef.current, [aiHeadingRef.current], { y: 16 });
+      revealOnScroll(aiListRef.current, aiListRef.current?.children, { y: 16 });
+    }
     revealOnScroll(experienceRef.current, [experienceHeadingRef.current], { y: 16 });
     revealOnScroll(skillsHeadingRef.current, [skillsHeadingRef.current], { y: 16 });
     revealOnScroll(skillsListRef.current, skillsListRef.current?.children, { y: 16 });
@@ -75,9 +81,9 @@ export default function Home() {
 
       <div className="max-w-5xl mx-auto px-5 laptop:px-0 pb-24">
         <Header
-          handleWorkScroll={scrollTo(workRef)}
-          handleExperienceScroll={scrollTo(experienceRef)}
-          handleAboutScroll={scrollTo(aboutRef)}
+          handleWorkScroll={() => scrollTo(workRef)}
+          handleExperienceScroll={() => scrollTo(experienceRef)}
+          handleAboutScroll={() => scrollTo(aboutRef)}
         />
 
         {/* Hero */}
@@ -96,7 +102,7 @@ export default function Home() {
               {data.heroSubtext}
             </p>
             <div ref={cta} className="mt-8 flex flex-wrap items-center gap-3">
-              <Button type="primary" onClick={scrollTo(workRef)}>
+              <Button type="primary" onClick={() => scrollTo(workRef)}>
                 See the work
               </Button>
               <Button type="ghost" href={data.resumeUrl} target="_blank">
@@ -151,6 +157,26 @@ export default function Home() {
             ))}
           </div>
         </section>
+
+        {/* AI practice */}
+        {data.aiPractice && (
+          <section className="pt-28 laptop:pt-36">
+            <div ref={aiHeadingRef}>
+              <h2 className="text-2xl laptop:text-3xl font-semibold tracking-tight">
+                {data.aiPractice.heading}
+              </h2>
+              <p className="mt-2 text-mist max-w-2xl">{data.aiPractice.intro}</p>
+            </div>
+            <div ref={aiListRef} className="mt-8 grid grid-cols-1 tablet:grid-cols-2 gap-x-10">
+              {data.aiPractice.points.map((point) => (
+                <div key={point.title} className="py-5 border-b border-white/10">
+                  <h3 className="text-base laptop:text-lg font-medium text-ink">{point.title}</h3>
+                  <p className="mt-1.5 text-mist leading-relaxed">{point.body}</p>
+                </div>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Experience */}
         <section ref={experienceRef} className="pt-28 laptop:pt-36 scroll-mt-24">

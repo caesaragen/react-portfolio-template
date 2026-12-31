@@ -1,4 +1,4 @@
-import { useRef, useState, useEffect } from "react";
+import { useRef, useSyncExternalStore } from "react";
 import { getAllPosts } from "../../utils/api";
 import { ISOToDate } from "../../utils";
 import Header from "../../components/Header";
@@ -11,14 +11,14 @@ import Button from "../../components/Button";
 const Blog = ({ posts }) => {
   const text = useRef();
   const router = useRouter();
-  const [mounted, setMounted] = useState(false);
+  const mounted = useSyncExternalStore(
+    () => () => {},
+    () => true,
+    () => false
+  );
 
   useIsomorphicLayoutEffect(() => {
     stagger([text.current], { y: 30 }, { y: 0 });
-  }, []);
-
-  useEffect(() => {
-    setMounted(true);
   }, []);
 
   const createBlog = () => {

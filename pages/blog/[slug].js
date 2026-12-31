@@ -32,7 +32,8 @@ const BlogPost = ({ post }) => {
           <img
             className="w-full h-96 rounded-lg shadow-lg object-cover"
             src={post.image}
-          ></img>
+            alt={post.title}
+          />
           <h1
             ref={textOne}
             className="mt-10 text-4xl mob:text-2xl laptop:text-6xl text-bold"

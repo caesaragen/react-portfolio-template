@@ -25,8 +25,8 @@
 ### How To Use
 
 - Clone this repo
-- run `yarn`
-- `yarn dev`
+- run `npm install`
+- `npm run dev`
 
 
 ### How To Deploy - 

@@ -37,7 +37,7 @@ export default function Home() {
   const aboutHeadingRef = useRef();
   const aboutListRef = useRef();
 
-  const scrollTo = (ref) => () =>
+  const scrollTo = (ref) =>
     window.scrollTo({ top: ref.current.offsetTop - 40, left: 0, behavior: "smooth" });
 
   useIsomorphicLayoutEffect(() => {
@@ -81,9 +81,9 @@ export default function Home() {
 
       <div className="max-w-5xl mx-auto px-5 laptop:px-0 pb-24">
         <Header
-          handleWorkScroll={scrollTo(workRef)}
-          handleExperienceScroll={scrollTo(experienceRef)}
-          handleAboutScroll={scrollTo(aboutRef)}
+          handleWorkScroll={() => scrollTo(workRef)}
+          handleExperienceScroll={() => scrollTo(experienceRef)}
+          handleAboutScroll={() => scrollTo(aboutRef)}
         />
 
         {/* Hero */}
@@ -102,7 +102,7 @@ export default function Home() {
               {data.heroSubtext}
             </p>
             <div ref={cta} className="mt-8 flex flex-wrap items-center gap-3">
-              <Button type="primary" onClick={scrollTo(workRef)}>
+              <Button type="primary" onClick={() => scrollTo(workRef)}>
                 See the work
               </Button>
               <Button type="ghost" href={data.resumeUrl} target="_blank">

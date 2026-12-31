@@ -29,9 +29,12 @@ const Edit = () => {
 
   // Project Handler
   const editProjects = (projectIndex, editProject) => {
-    let copyProjects = data.projects;
-    copyProjects[projectIndex] = { ...editProject };
-    setData({ ...data, projects: copyProjects });
+    setData({
+      ...data,
+      projects: data.projects.map((item, index) =>
+        index === projectIndex ? { ...editProject } : item
+      ),
+    });
   };
 
   const addProject = () => {
@@ -53,17 +56,21 @@ const Edit = () => {
   };
 
   const deleteProject = (id) => {
-    const copyProjects = data.projects;
-    copyProjects = copyProjects.filter((project) => project.id !== id);
-    setData({ ...data, projects: copyProjects });
+    setData({
+      ...data,
+      projects: data.projects.filter((project) => project.id !== id),
+    });
   };
 
   // Services Handler
 
   const editServices = (serviceIndex, editService) => {
-    let copyServices = data.services;
-    copyServices[serviceIndex] = { ...editService };
-    setData({ ...data, services: copyServices });
+    setData({
+      ...data,
+      services: data.services.map((item, index) =>
+        index === serviceIndex ? { ...editService } : item
+      ),
+    });
   };
 
   const addService = () => {
@@ -82,17 +89,21 @@ const Edit = () => {
   };
 
   const deleteService = (id) => {
-    const copyServices = data.services;
-    copyServices = copyServices.filter((service) => service.id !== id);
-    setData({ ...data, services: copyServices });
+    setData({
+      ...data,
+      services: data.services.filter((service) => service.id !== id),
+    });
   };
 
   // Socials Handler
 
   const editSocials = (socialIndex, editSocial) => {
-    let copySocials = data.socials;
-    copySocials[socialIndex] = { ...editSocial };
-    setData({ ...data, socials: copySocials });
+    setData({
+      ...data,
+      socials: data.socials.map((item, index) =>
+        index === socialIndex ? { ...editSocial } : item
+      ),
+    });
   };
 
   const addSocials = () => {
@@ -110,9 +121,10 @@ const Edit = () => {
   };
 
   const deleteSocials = (id) => {
-    const copySocials = data.socials;
-    copySocials = copySocials.filter((social) => social.id !== id);
-    setData({ ...data, socials: copySocials });
+    setData({
+      ...data,
+      socials: data.socials.filter((social) => social.id !== id),
+    });
   };
 
   return (

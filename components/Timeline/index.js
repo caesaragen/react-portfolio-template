@@ -4,15 +4,8 @@ import { revealOnScroll } from "../../animations";
 
 const Timeline = ({ items }) => {
   const wrapRef = useRef();
-  const itemRefs = useRef([]);
-  itemRefs.current = [];
-
-  const registerItem = (el) => {
-    if (el) itemRefs.current.push(el);
-  };
-
   useIsomorphicLayoutEffect(() => {
-    revealOnScroll(wrapRef.current, itemRefs.current, { y: 20, staggerAmount: 0.15 });
+    revealOnScroll(wrapRef.current, wrapRef.current?.querySelectorAll("[data-timeline-item]"), { y: 20, staggerAmount: 0.15 });
   }, []);
 
   return (
@@ -21,7 +14,7 @@ const Timeline = ({ items }) => {
       {items.map((item) => (
         <div
           key={item.company + item.period}
-          ref={registerItem}
+          data-timeline-item
           className="relative pb-12 last:pb-0"
         >
           <span className="absolute -left-8 tablet:-left-10 top-1.5 w-4 h-4 rounded-full bg-void border-2 border-signal transition-transform duration-300 group-hover:scale-110" />
